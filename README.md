@@ -53,19 +53,6 @@ Outside of IT, I enjoy skiing, cooking, history, karaoke, video games, and spend
 
 ---
 
-## CORE
-
-**CORE** is a shorthand for the four areas that best describe how I approach software and infrastructure work: building systems, operating them, keeping them dependable, and making practical engineering decisions.
-
-| | Pillar | What it means |
-| :---: | --- | --- |
-| **C** | **Code** | Backend systems, APIs, fullstack applications, integrations, and developer tooling. |
-| **O** | **Operations** | Linux, containers, virtualization, networking, deployment, and selfhosted infrastructure. |
-| **R** | **Reliability** | Testing, observability, security, resilience, and predictable system behavior. |
-| **E** | **Engineering** | Architecture, maintainability, technical trade-offs, documentation, and pragmatic problem solving. |
-
----
-
 ## Technology Stack
 
 ### Languages & Runtimes
